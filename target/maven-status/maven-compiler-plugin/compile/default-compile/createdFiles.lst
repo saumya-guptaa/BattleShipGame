@@ -1,0 +1,15 @@
+com/game/entity/GameStatus.class
+com/game/exception/PositionOverlapException.class
+com/game/exception/OutOfAreaException.class
+com/game/entity/Game.class
+com/game/validation/ShipPositionValidator.class
+com/game/factory/ShipFactory.class
+com/game/strategy/RandomFiringStrategy.class
+com/game/strategy/FiringStrategy.class
+com/game/entity/Ship.class
+com/game/service/GameService.class
+com/game/entity/BattleField.class
+com/game/entity/CoordinatePair.class
+com/game/entity/Player.class
+com/game/validation/GameValidator.class
+com/game/BattleShipGameApplication.class

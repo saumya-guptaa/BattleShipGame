@@ -1,0 +1,15 @@
+/Users/saumyag/Downloads/BattleshipGame-Maven/src/main/java/com/game/BattleShipGameApplication.java
+/Users/saumyag/Downloads/BattleshipGame-Maven/src/main/java/com/game/entity/BattleField.java
+/Users/saumyag/Downloads/BattleshipGame-Maven/src/main/java/com/game/entity/CoordinatePair.java
+/Users/saumyag/Downloads/BattleshipGame-Maven/src/main/java/com/game/entity/Game.java
+/Users/saumyag/Downloads/BattleshipGame-Maven/src/main/java/com/game/entity/GameStatus.java
+/Users/saumyag/Downloads/BattleshipGame-Maven/src/main/java/com/game/entity/Player.java
+/Users/saumyag/Downloads/BattleshipGame-Maven/src/main/java/com/game/entity/Ship.java
+/Users/saumyag/Downloads/BattleshipGame-Maven/src/main/java/com/game/exception/OutOfAreaException.java
+/Users/saumyag/Downloads/BattleshipGame-Maven/src/main/java/com/game/exception/PositionOverlapException.java
+/Users/saumyag/Downloads/BattleshipGame-Maven/src/main/java/com/game/factory/ShipFactory.java
+/Users/saumyag/Downloads/BattleshipGame-Maven/src/main/java/com/game/service/GameService.java
+/Users/saumyag/Downloads/BattleshipGame-Maven/src/main/java/com/game/strategy/FiringStrategy.java
+/Users/saumyag/Downloads/BattleshipGame-Maven/src/main/java/com/game/strategy/RandomFiringStrategy.java
+/Users/saumyag/Downloads/BattleshipGame-Maven/src/main/java/com/game/validation/GameValidator.java
+/Users/saumyag/Downloads/BattleshipGame-Maven/src/main/java/com/game/validation/ShipPositionValidator.java
